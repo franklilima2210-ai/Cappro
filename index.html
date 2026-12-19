@@ -210,6 +210,29 @@ footer nav a:hover{background:rgba(255,255,255,.12)}
   *{transition:none!important}
 }
 </style>
+<style id="mobile-fix">
+html,body{overflow-x:clip;max-width:100%}
+.wrap,.header-in,.footer-in{width:100%}
+.comp-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.seg-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.contact-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}
+form.msg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.company{grid-template-columns:270px minmax(0,1fr)}
+.video-grid,.contact-blocks{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.prose,.company>*,.comp-card,.seg-card,.cli-col,form.msg>*{min-width:0}
+p,li,h1,h2,h3{overflow-wrap:break-word}
+a{overflow-wrap:anywhere}
+form.msg input,form.msg textarea{min-width:0}
+@media (max-width:1020px){.comp-grid,.cli-grid,.seg-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:820px){.contact-grid,.company{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap,.header-in,.footer-in{padding-inline:18px}
+  .comp-grid,.cli-grid,form.msg,.video-grid,.contact-blocks{grid-template-columns:minmax(0,1fr)}
+  .seg-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .hero h1{font-size:clamp(27px,8vw,34px)}
+}
+</style>
 </head>
 <body>
 
